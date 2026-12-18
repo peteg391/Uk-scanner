@@ -3,6 +3,7 @@ III,3i,Investment banking and brokerage services,III.L
 ABDN,Aberdeen Group,Investment banking and brokerage services,ABDN.L
 ADM,Admiral Group,Non-life insurance,ADM.L
 AAF,Airtel Africa,Telecommunications service providers,AAF.L
+AMC,Airtel Mobile Commerce,Investment banking and brokerage services,AMC.L
 ALW,Alliance Witan,Closed end investments,ALW.L
 AAL,Anglo American plc,Industrial metals and mining,AAL.L
 ANTO,Antofagasta plc,Industrial metals and mining,ANTO.L
@@ -45,7 +46,6 @@ HSX,Hiscox,Non-life insurance,HSX.L
 HWDN,Howdens Joinery,Retailers,HWDN.L
 HSBA,HSBC,Banks,HSBA.L
 ICG,ICG,Investment banking and brokerage services,ICG.L
-IGG,IG Group,Investment banking and brokerage services,IGG.L
 IHG,IHG Hotels & Resorts,Travel and leisure,IHG.L
 IMI,IMI,Electronic and electrical equipment,IMI.L
 IMB,Imperial Brands,Tobacco,IMB.L
@@ -209,6 +209,7 @@ HOC,Hochschild Mining,Basic resources,HOC.L
 BOWL,Hollywood Bowl Group,Travel and leisure,BOWL.L
 HTG,Hunting,"Oil, gas and coal",HTG.L
 ICGT,ICG Enterprise Trust,Investment trusts,ICGT.L
+IGG,IG Group,Investment banking and brokerage services,IGG.L
 INCH,Inchcape,Retailers,INCH.L
 IHP,IntegraFin Holdings,Financial services,IHP.L
 INPP,International Public Partnerships,Financial services,INPP.L
@@ -267,7 +268,6 @@ PAF,Pan African Resources,Precious metals and mining,PAF.L
 PINT,Pantheon Infrastructure,Investment trusts,PINT.L
 PIN,Pantheon International,Equity investments,PIN.L
 PAG,Paragon Banking Group,Financial services,PAG.L
-PEY,Partners Group Private Equity,Investment trusts,PEY.L
 PPET,Patria Private Equity Trust,Financial services,PPET.L
 PNN,Pennon Group,"Gas, water & multiutilities",PNN.L
 PSN,Persimmon,Household goods & home construction,PSN.L
@@ -303,10 +303,10 @@ ATR,Schroder Asian Total Return Investment Company,Investment trusts,ATR.L
 SDP,Schroder AsiaPacific Fund,Investment trusts,SDP.L
 SOI,Schroder Oriental Income Fund,Financial services,SOI.L
 SAIN,Scottish American Investment Company,Investment trusts,SAIN.L
-SEIT,SDCL Efficiency Income Trust,Energy,SEIT.L
 SEQI,Sequoia Economic Infrastructure Income Fund,Financial services,SEQI.L
 SSIT,Seraphim Space Investment Trust,Investment trusts,SSIT.L
 SRP,Serco,Support services,SRP.L
+SER,Serica Energy,Non-renewable energy,SER.L
 SHC,Shaftesbury Capital,Real estate investment trusts,SHC.L
 SHAW,Shawbrook Bank,Banking,SHAW.L
 SRE,Sirius Real Estate,Real estate,SRE.L
@@ -321,6 +321,7 @@ TBCG,TBC Bank,Banks,TBCG.L
 TEP,Telecom Plus,Telecomms,TEP.L
 TMPL,Temple Bar Investment Trust,Collective investments,TMPL.L
 TEM,Templeton Emerging Markets Investment Trust,Investment trusts,TEM.L
+TBTG,The Beauty Tech Group,"Personal care, drug and grocery stores",TBTG.L
 TRIG,The Renewables Infrastructure Group,Investment trusts,TRIG.L
 THG,THG,Personal products,THG.L
 TCAP,TP ICAP,Support services,TCAP.L
@@ -335,7 +336,6 @@ VSVS,Vesuvius,General industrials,VSVS.L
 VCT,Victrex,Chemicals,VCT.L
 VEIL,Vietnam Enterprise Investments,General financial,VEIL.L
 VOF,VinaCapital Vietnam Opportunity Fund,General financial,VOF.L
-VTY,Vistry Group,Home construction,VTY.L
 VLX,Volex,Industrial goods and services,VLX.L
 FAN,Volution Group,Construction & materials,FAN.L
 WOSG,Watches of Switzerland,Personal goods,WOSG.L
